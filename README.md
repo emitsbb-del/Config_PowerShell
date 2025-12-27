@@ -37,15 +37,16 @@ Al abrir PowerShell verás:
 -------------------
 
 ## Pasos
+- Instala la terminal y PowerShell en Microsoft Store
 - Se necesita entrar al PowerShell instalado en Microsoft Store.
 - Una ves adentro irse a la configuración.
 - Estando en la configuración pones PowerShell como perfil predeterminado.
 - Ahi configuras la Aplicacion de terminal predeternuinada a Host de Consola de Windows.
 - Para modificarlo a tu gusto en la parte inferior izquierda seleccionas PowerShell
   y bajas en el apartado de apariencia.
-- Ya que termines guardas, vas a al PowerShell y poner $PROFILE.
-- Buscas la dirección y modificas el archivo .ps1 (si no existe, cre un archivo con
-  el siguiente nombre Microsoft.PowerShell_profile.ps1.
+- Ya que termines guardas, vas a al PowerShell y pones $PROFILE.
+- Buscas la dirección y modificas el archivo .ps1 (si no existe, crea un archivo con
+  el siguiente nombre 'Microsoft.PowerShell_profile.ps1' y lo pones dentro de una carpeta llamada PowerShell.
 - Ya creado ahi insertas el codigo que esta en el repositorio.
 - Y con gusto propio puedes modificarlo a tu manera :) (Recuerda buscar paginas como Text to
   ASCII o Image to ASCII para el texto grande).
